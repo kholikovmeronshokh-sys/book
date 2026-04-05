@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>When the Villain Wins • English Edition</title>
+  <meta name="description" content="English edition of When the Villain Wins.">
+  <meta name="theme-color" content="#1a1216">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body data-language="en">
+  <main class="reader-shell">
+    <header class="reader-header">
+      <a class="brand-link" href="/landing/">Home</a>
+      <div class="header-links">
+        <a class="header-link" href="/book/">Русская книга</a>
+        <a class="header-link active" href="/english/">English Edition</a>
+        <a class="header-link" href="/kratko-o-knige/">Кратко о книге</a>
+        <button id="theme-toggle" class="theme-toggle" type="button">Dark Mode</button>
+      </div>
+    </header>
+
+    <section class="book-stage">
+      <aside class="book-sidebar">
+        <div class="book-cover-card">
+          <p class="sidebar-kicker">Cover</p>
+          <img src="../assets/077a1dbf-3dd2-4583-a02a-7960a24d958e.png" alt="Cover of When the Villain Wins">
+          <a class="cover-back-link" href="/landing/">Return to home</a>
+        </div>
+
+        <div class="toc-card">
+          <p class="sidebar-kicker">Contents</p>
+          <div id="toc" class="toc"></div>
+        </div>
+      </aside>
+
+      <section class="book-reader">
+        <div class="reader-toolbar">
+          <div>
+            <p id="page-kicker" class="page-kicker">Page 1</p>
+            <h1 id="page-title">Prologue. Field After Sunset</h1>
+          </div>
+          <div class="toolbar-actions">
+            <button id="prev-page" type="button">Previous</button>
+            <button id="next-page" type="button">Next</button>
+          </div>
+        </div>
+
+        <article id="page-card" class="page-card">
+          <div class="page-topline">
+            <span id="progress-label">1 / 30</span>
+            <div class="progress-track" aria-hidden="true">
+              <div id="progress-bar" class="progress-bar"></div>
+            </div>
+          </div>
+          <div id="page-text" class="page-text"></div>
+          <div class="page-footer">
+            <span>When the Villain Wins</span>
+            <span id="page-number">1</span>
+          </div>
+        </article>
+      </section>
+    </section>
+  </main>
+  <script src="../script.js"></script>
+  <script src="../pwa.js"></script>
+</body>
+</html>

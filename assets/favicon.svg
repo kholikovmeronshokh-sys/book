@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1a1216"/>
+      <stop offset="100%" stop-color="#0d0a0d"/>
+    </linearGradient>
+    <radialGradient id="fireCore" cx="50%" cy="58%" r="42%">
+      <stop offset="0%" stop-color="#fff4c8"/>
+      <stop offset="30%" stop-color="#ffcc6e"/>
+      <stop offset="62%" stop-color="#ff7a2f"/>
+      <stop offset="100%" stop-color="#b12d18"/>
+    </radialGradient>
+    <radialGradient id="fireGlow" cx="50%" cy="62%" r="50%">
+      <stop offset="0%" stop-color="#ffb85c" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ff5b2b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <circle cx="32" cy="39" r="18" fill="url(#fireGlow)"/>
+  <path d="M31 10 C38 17 41 21 40 28 C46 25 50 31 50 37 C50 49 41 56 31 56 C21 56 14 49 14 39 C14 31 19 25 25 21 C25 27 29 29 31 31 C32 24 34 18 31 10 Z" fill="url(#fireCore)"/>
+  <path d="M31 24 C35 28 37 31 37 36 C41 34 43 37 43 40 C43 47 38 51 31 51 C24 51 20 46 20 40 C20 35 23 32 27 29 C27 33 29 35 31 36 C32 32 33 28 31 24 Z" fill="#fff2cb" opacity="0.88"/>
+</svg>

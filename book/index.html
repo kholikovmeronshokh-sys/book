@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Когда Злодей Побеждает • Книга</title>
+  <meta name="description" content="Русская версия книги Когда Злодей Побеждает.">
+  <meta name="theme-color" content="#1a1216">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body data-language="ru">
+  <main class="reader-shell">
+    <header class="reader-header">
+      <a class="brand-link" href="/landing/">Home</a>
+      <div class="header-links">
+        <a class="header-link active" href="/book/">Русская книга</a>
+        <a class="header-link" href="/english/">English Edition</a>
+        <a class="header-link" href="/kratko-o-knige/">Кратко о книге</a>
+        <button id="theme-toggle" class="theme-toggle" type="button">Тёмная тема</button>
+      </div>
+    </header>
+
+    <section class="book-stage">
+      <aside class="book-sidebar">
+        <div class="book-cover-card">
+          <p class="sidebar-kicker">Обложка</p>
+          <img src="../assets/077a1dbf-3dd2-4583-a02a-7960a24d958e.png" alt="Обложка книги Когда Злодей Побеждает">
+          <a class="cover-back-link" href="/landing/">Вернуться на home</a>
+        </div>
+
+        <div class="toc-card">
+          <p class="sidebar-kicker">Содержание</p>
+          <div id="toc" class="toc"></div>
+        </div>
+      </aside>
+
+      <section class="book-reader">
+        <div class="reader-toolbar">
+          <div>
+            <p id="page-kicker" class="page-kicker">Страница 1</p>
+            <h1 id="page-title">Пролог. Поле после заката</h1>
+          </div>
+          <div class="toolbar-actions">
+            <button id="prev-page" type="button">Назад</button>
+            <button id="next-page" type="button">Вперёд</button>
+          </div>
+        </div>
+
+        <article id="page-card" class="page-card">
+          <div class="page-topline">
+            <span id="progress-label">1 / 30</span>
+            <div class="progress-track" aria-hidden="true">
+              <div id="progress-bar" class="progress-bar"></div>
+            </div>
+          </div>
+          <div id="page-text" class="page-text"></div>
+          <div class="page-footer">
+            <span>Когда Злодей Побеждает</span>
+            <span id="page-number">1</span>
+          </div>
+        </article>
+      </section>
+    </section>
+  </main>
+  <script src="../script.js"></script>
+  <script src="../pwa.js"></script>
+</body>
+</html>
